@@ -1,0 +1,10 @@
+@import "tailwindcss";
+body{
+    background-color: black;
+}
+.notes::-webkit-scrollbar{
+    display: none;
+}
+.note::-webkit-scrollbar{
+    display: none;
+}
